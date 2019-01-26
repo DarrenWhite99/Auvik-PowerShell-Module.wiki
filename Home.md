@@ -38,34 +38,11 @@ Description: Loads previously exported settings.
 Options: None  
 
 # Functions by Endpoint
-## Billing
-### Get-AuvikBillingInfo
-Description: Returns Billing Information  
+## [Alerts](https://github.com/DarrenWhite99/Auvik-PowerShell-Module/wiki/Alerts)
 
-    Options: [-Tenant|PrimaryTenant <tenantdomainname>]  
-        [-QueryTenant <tenantdomainname>] [-Descendants <all|children>]  
-        [-Date|FromDate <Datestamp for earliest record>]  
-        [-ToDate <Datestamp for latest record>]  
-        [-Daily <True|False>]  
+## [Billing](https://github.com/DarrenWhite99/Auvik-PowerShell-Module/wiki/Billing)
 
-### Get-AuvikBillingDetails
-Description: Returns Billing Details
-
-    Options: [-Tenant|PrimaryTenant <tenantdomainname>]  
-        [-QueryTenant <tenantdomainname>] [-Descendants <all|children>]  
-        [-Date|FromDate <Datestamp for earliest record>]  
-        [-ToDate <Datestamp for latest record>]  
-        [-Daily <True|False>]  
-
-## Component
-### Get-AuvikComponentsInfo
-Description: Returns Component Information  
-
-    Options: [-ID <List of Component IDs>]  
-    Options: [-Tenants <List of Tenant IDs>] [-Devices <List of Device IDs>]  
-        [-DeviceName <Match for Device Name>]  
-        [-CurrentStatus <ok|degraded|failed>]  
-        [-ModifiedAfter <Datestamp for earliest record>]  
+## [Component](https://github.com/DarrenWhite99/Auvik-PowerShell-Module/wiki/Component)
 
 ## Configuration
 ### Get-AuvikDeviceConfiguration
@@ -84,34 +61,7 @@ Description: Test the current or provided credential to verify access. Returns t
     Options: [-UserName <Auvik Username>] [-ApiKey <User API Key>] [-Quiet]  
     Options: [-Credential <Credential Object>] [-Quiet]  
 
-## Device
-### Get-AuvikDevicesInfo
-Description: Returns Device Information  
-
-    Options: [-ID <List of Device IDs>] [-IncludeDetailFields <discoveryStatus,components,connectedDevices,configurations,manageStatus,interfaces>]  
-    Options: [-Tenants <List of Tenant IDs>] [-Networks <List of Network IDs>]  
-        [-MakeModel <Match for Make/Model>] [-VendorName <Match for Vendor>]  
-        [-ModifiedAfter <Datestamp for earliest record>]  
-        [-IncludeDetailFields <discoveryStatus,components,connectedDevices,configurations,manageStatus,interfaces>]  
-        [-Status <online|offline|unreachable|testing|unknown|dormant|notPresent|lowerLayerDown>]  
-        [-DeviceType <unknown|switch|l3Switch|router|accessPoint|firewall|workstation|server|storage|printer|copier|hypervisor|multimedia|phone|tablet|handheld|virtualAppliance|bridge|controller|hub|modem|ups|module|loadBalancer|camera|telecommunications|packetProcessor|chassis|airConditioner|virtualMachine|pdu|ipPhone|backhaul|internetOfThings|voipSwitch|stack|backupDevice|timeClock|lightingDevice|audioVisual|securityAppliance|utm|alarm|buildingManagement|ipmi|thinAccessPoint|thinClient>]  
-
-### Get-AuvikDevicesDetails
-Description: Returns Device Details  
-
-    Options: [-ID <List of Device IDs>]  
-    Options: [-Tenants <List of Tenant IDs>] [-ManagedStatus <True|False|Null>]  
-        [-SNMPDiscovery <disabled|determining|notSupported|notAuthorized|authorizing|authorized|privileged>]  
-        [-WMIDiscovery <disabled|determining|notSupported|notAuthorized|authorizing|authorized|privileged>]  
-        [-LoginDiscovery <disabled|determining|notSupported|notAuthorized|authorizing|authorized|privileged>]  
-        [-VMWareDiscovery <disabled|determining|notSupported|notAuthorized|authorizing|authorized|privileged>]  
-
-### Get-AuvikDevicesExtendedDetails
-Description: Returns Extended Device Information. Information varies by Device Type  
-
-    Options: [-ID <List of Device IDs>]  
-    Options: [-Tenants <List of Tenant IDs>] [-ModifiedAfter <Datestamp for earliest record>]  
-        [-DeviceType <unknown|switch|l3Switch|router|accessPoint|firewall|workstation|server|storage|printer|copier|hypervisor|multimedia|phone|tablet|handheld|virtualAppliance|bridge|controller|hub|modem|ups|module|loadBalancer|camera|telecommunications|packetProcessor|chassis|airConditioner|virtualMachine|pdu|ipPhone|backhaul|internetOfThings|voipSwitch|stack|backupDevice|timeClock|lightingDevice|audioVisual|securityAppliance|utm|alarm|buildingManagement|ipmi|thinAccessPoint|thinClient>]  
+## [Device](https://github.com/DarrenWhite99/Auvik-PowerShell-Module/wiki/Device)
 
 ## Entity
 ### Get-AuvikEntityAudits
