@@ -1,7 +1,7 @@
 Welcome to the Auvik-PowerShell-Module wiki!
 
 # Auvik-PowerShell-Module
-PowerShell Wrapper for the Auvik API  
+PowerShell Wrapper for the [Auvik API](https://auvikapi.us1.my.auvik.com/docs)  
 
 # Base Module Functions
 ### Add-AuvikBaseURI
