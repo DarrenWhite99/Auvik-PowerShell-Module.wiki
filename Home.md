@@ -7,8 +7,10 @@ PowerShell Wrapper for the [Auvik API](https://auvikapi.us1.my.auvik.com/docs)
 ### Add-AuvikBaseURI
 Description: Set the URI for API access  
 
+    Options: Will set Base URI to default of https://auvikapi.us1.my.auvik.com if no option is provided.  
     Options: [-BaseURI <URL>]  
     Options: [-DC <US|EU>]  
+    Options: [-DC <USx|EUx>]  
 
 ### Get-AuvikBaseURI
 Description: Returns the URI configured for the current session  
@@ -44,15 +46,7 @@ Options: None
 
 ## [Component](https://github.com/DarrenWhite99/Auvik-PowerShell-Module/wiki/Component)
 
-## Configuration
-### Get-AuvikDeviceConfiguration
-Description: Returns information on device configurations.  
-
-    Options: [-ID <Configuration ID>]  
-    Options: [-Tenants <List of Tenant IDs>] [-Devices <List of Device IDs>]  
-        [-BackupTimeAfter <Datestamp for earliest backup>]  
-        [-BackupTimeBefore <Datestamp for latest backup>]  
-        [-IsRunning <True|False|Null>]  
+## [Configuration](https://github.com/DarrenWhite99/Auvik-PowerShell-Module/wiki/Configuration)
 
 ## Credentials
 ### Confirm-AuvikAPICredential
